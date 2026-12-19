@@ -4,7 +4,9 @@
 
 Find complex branches, repeated function bodies and common Python maintenance pitfalls.
 
-![Synthetic demo results](preview.svg)
+![CodeSense desktop dashboard](docs/desktop.png)
+
+[Mobile screenshot](docs/mobile.png) · [Sample metrics](preview.svg)
 
 ## Try the workflow
 
@@ -65,7 +67,7 @@ Open [interactive API docs](http://127.0.0.1:8000/docs). Try `GET /api/demo`, th
 
 ## Verification
 
-Run `python -m unittest -v` from the repository root. GitHub Actions checks the Python suite, compiles the frontend, submits the sample in Chrome at desktop and mobile sizes and tests the JSON export. Download **dashboard-previews** from a successful [workflow run](https://github.com/Krishnasali/DataPilot/actions/workflows/verify.yml?query=branch%3ACodeSense) for browser screenshots. The graphic above summarizes a synthetic sample run.
+Run `python -m unittest -v` from the repository root. GitHub Actions checks the Python suite, compiles the frontend, submits the sample in Chrome at desktop and mobile sizes and tests the JSON export. Download **dashboard-previews** from a successful [workflow run](https://github.com/Krishnasali/DataPilot/actions/workflows/verify.yml?query=branch%3ACodeSense) for browser screenshots. The screenshots show the synthetic example in Chrome.
 
 This is a single-user portfolio project. Run it locally with trusted inputs. It has no user authentication or multi-tenant isolation. The demo is for learning and evaluation.
 
