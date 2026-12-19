@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 320" font-family="system-ui, sans-serif">
+<rect width="1040" height="320" rx="24" fill="#101827"/>
+<text x="40" y="54" fill="#4bdac1" font-size="17" letter-spacing="3">DATAPILOT   /   SAMPLE RUN</text>
+<text x="40" y="103" fill="#b4c2d7" font-size="18">Unique rows</text>
+<text x="40" y="149" fill="#fff" font-weight="600" font-size="36">12</text>
+<text x="370" y="103" fill="#b4c2d7" font-size="18">Columns</text>
+<text x="370" y="149" fill="#fff" font-weight="600" font-size="36">4</text>
+<text x="700" y="103" fill="#b4c2d7" font-size="18">Missing cells</text>
+<text x="700" y="149" fill="#fff" font-weight="600" font-size="36">0</text>
+<rect x="40.0" y="171.0" width="262.4" height="84.0" fill="#4bdac1" rx="4" opacity="0.70"/>
+<rect x="360.0" y="193.3" width="262.4" height="61.7" fill="#4bdac1" rx="4" opacity="0.85"/>
+<rect x="680.0" y="207.2" width="262.4" height="47.8" fill="#4bdac1" rx="4" opacity="1.00"/>
+<text x="40" y="294" fill="#c1cede" font-size="17">Groups ranked by result  ·  3 values</text></svg>
