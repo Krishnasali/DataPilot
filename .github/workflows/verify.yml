@@ -1,0 +1,30 @@
+name: Verify
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr fonts-dejavu-core
+      - run: python -m pip install -r requirements.txt playwright
+      - run: python -m unittest -v
+      - run: npm install --no-fund --no-audit && npm run build
+        working-directory: web
+      - name: Check desktop and mobile workflows
+        run: |
+          python -m uvicorn app:app --port 8000 &
+          python smoke.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dashboard-previews
+          path: screenshots/*.png
+          retention-days: 14
