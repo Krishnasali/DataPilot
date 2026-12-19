@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 320" font-family="system-ui, sans-serif">
+<rect width="1040" height="320" rx="24" fill="#101827"/>
+<text x="40" y="54" fill="#92b4fa" font-size="17" letter-spacing="3">CODESENSE   /   SAMPLE RUN</text>
+<text x="40" y="103" fill="#b4c2d7" font-size="18">Modules</text>
+<text x="40" y="149" fill="#fff" font-weight="600" font-size="36">1</text>
+<text x="370" y="103" fill="#b4c2d7" font-size="18">Functions</text>
+<text x="370" y="149" fill="#fff" font-weight="600" font-size="36">1</text>
+<text x="700" y="103" fill="#b4c2d7" font-size="18">Findings</text>
+<text x="700" y="149" fill="#fff" font-weight="600" font-size="36">2</text>
+<rect x="40.0" y="171.0" width="787.2" height="84.0" fill="#92b4fa" rx="4" opacity="1.00"/>
+<text x="40" y="294" fill="#c1cede" font-size="17">Function complexity  ·  1 values</text></svg>
