@@ -1,0 +1,28 @@
+services:
+  dashboard:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DATABASE_URL: postgresql://analyst:${DB_PASSWORD:?Set DB_PASSWORD}@postgres:5432/workspace
+    volumes:
+      - models:/app/registry
+    depends_on:
+      postgres:
+        condition: service_healthy
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: analyst
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD}
+      POSTGRES_DB: workspace
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U analyst -d workspace"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - history:/var/lib/postgresql/data
+volumes:
+  history:
+  models:

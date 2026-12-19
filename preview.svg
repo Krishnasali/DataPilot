@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 320" font-family="system-ui, sans-serif">
+<rect width="1040" height="320" rx="24" fill="#101827"/>
+<text x="40" y="54" fill="#61d7ea" font-size="17" letter-spacing="3">MODELOPS   /   SAMPLE RUN</text>
+<text x="40" y="103" fill="#b4c2d7" font-size="18">Winner C</text>
+<text x="40" y="149" fill="#fff" font-weight="600" font-size="36">10.0</text>
+<text x="370" y="103" fill="#b4c2d7" font-size="18">Test F1</text>
+<text x="370" y="149" fill="#fff" font-weight="600" font-size="36">0.956</text>
+<text x="700" y="103" fill="#b4c2d7" font-size="18">Test ROC AUC</text>
+<text x="700" y="149" fill="#fff" font-weight="600" font-size="36">0.992</text>
+<rect x="40.0" y="240.0" width="131.2" height="15.0" fill="#61d7ea" rx="4" opacity="0.62"/>
+<rect x="200.0" y="174.0" width="131.2" height="81.0" fill="#61d7ea" rx="4" opacity="0.70"/>
+<rect x="360.0" y="172.3" width="131.2" height="82.7" fill="#61d7ea" rx="4" opacity="0.78"/>
+<rect x="520.0" y="171.6" width="131.2" height="83.4" fill="#61d7ea" rx="4" opacity="0.85"/>
+<rect x="680.0" y="171.0" width="131.2" height="84.0" fill="#61d7ea" rx="4" opacity="0.93"/>
+<rect x="840.0" y="171.5" width="131.2" height="83.5" fill="#61d7ea" rx="4" opacity="1.00"/>
+<text x="40" y="294" fill="#c1cede" font-size="17">Validation F1 by regularization  ·  6 values</text></svg>
